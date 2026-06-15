@@ -1,0 +1,22 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "asdasdsadsadasdasdsadsadsadsadsa",
+      "description": "1",
+      "price": "1"
+    },
+    {
+      "id": 2,
+      "name": "2",
+      "description": "2",
+      "price": "2"
+    },
+    {
+      "id": 3,
+      "name": "3",
+      "description": "3",
+      "price": "3"
+    }
+  ]
+}
